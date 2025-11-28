@@ -1,0 +1,5 @@
+fastapi==0.104.1
+uvicorn==0.23.2
+vobject==0.9.6 #VCF/VCard generation
+qrcode==7.4.2
+Pillow==10.1.0
